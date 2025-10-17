@@ -1,0 +1,10 @@
+первое - удалить из /resources/static/schema moodle_api_db что-то такое
+потом обычный запуск через mvn spring-boot:run
+
+потом зайти на localhost:8080/h2-console
+ввести такие данные для подключения к базе:
+Поле	Значение
+Driver Class	org.h2.Driver
+JDBC URL	jdbc:h2:file:./src/main/resources/static/schema/moodle_api_db;MODE=LEGACY;AUTO_SERVER=TRUE
+User Name	sa
+Password	empty
